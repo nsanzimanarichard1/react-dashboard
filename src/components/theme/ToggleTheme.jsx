@@ -12,13 +12,16 @@ export const MyThemeContext = createContext();
     useEffect(()=>{
         document.body.className = '';
         const bgClass =  theme === 'dark'? 'bg-gray-700':'bg-white';
-        const textColor= theme  === 'light'? false: 'text-white'
+        const textColor= theme  === 'light'? false: 'text-black'
+        
 
         document.body.classList.add(
             
             bgClass, textColor
 
         );
+
+        
     },[theme])
 
  return(

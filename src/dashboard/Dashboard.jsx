@@ -1,4 +1,4 @@
-import React from 'react'
+import {React, useContext, useState} from 'react'
 import { IoSettingsOutline, IoCube, IoCheckmarkCircleOutline  } from "react-icons/io5";
 import { FiUsers } from "react-icons/fi";
 import { GrPersonalComputer } from "react-icons/gr";
@@ -9,11 +9,16 @@ import RecentAddedProduct from '../components/RecentAddedProduct';
 import { useUsers } from '../Hooks/useUsers';
 import { userProducts } from '../Hooks/useProducts';
 import UserTable from '../components/UserTable';
+import { MyThemeContext } from '../components/theme/ToggleTheme';
+
 const Dashboard = () => {
 const {users} = useUsers();
 const {productsList} = userProducts();
+const {theme, toggleTheme} = useContext(MyThemeContext)
+
+
   return (
-    <div className='w-full'>
+    <div className= {` ${theme === 'dark'? 'bg-gray-700 text-white': 'bg-white'} w-full lg:ml-70 mt-20`}>
         <div className='bg-blue-600 flex gap-3 rounded-xl border-b-blue-600 m-4 p-6 w-auto'>
             <div className=''>
                 < IoCube className='text-3xl  text-white'/>
@@ -31,7 +36,7 @@ const {productsList} = userProducts();
             </div>
         </div>
 
-        <div className='flex justify-between m-4'>
+        <div className='grid  md:grid-cols-2 lg:grid-cols-4'>
             <div className='flex gap-3 p-5 border-amber-50 shadow-lg border  justify-center items-center rounded-2xl'>
                  <div className='bg-sky-100  shadow-2xl h-12 w-12 text-center p-2 rounded-lg m-2'>
                     <FiUsers className='text-blue-600 text-2xl'/>
@@ -42,6 +47,7 @@ const {productsList} = userProducts();
                     
                  </div> 
             </div>
+            {/* product */}
             <div className='flex gap-3 p-5 border-amber-50 shadow-lg border justify-center items-center rounded-2xl'>
                  <div className='bg-sky-100 h-12 w-12 text-center p-2 rounded-lg m-2'>
                     <IoCube className='text-blue-600 text-2xl'/>

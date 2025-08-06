@@ -8,52 +8,59 @@ export const UsersProvider = ({children}) =>{
     [
     {
     name: "John Smith",
-    email: "john.smith@ihuza.com",
+    email: "johnsmith@ihuza.com",
     role: "Admin",
     status: "Active",
-    lastLogin: "2 hours ago"
+    lastLogin: "2 hours ago",
+    password: 12345678
   },
   {
     name: "Sarah Johnson",
-    email: "sarah.j@ihuza.com",
+    email: "sarahj@ihuza.com",
     role: "Manager",
     status: "Active",
-    lastLogin: "5 hours ago"
+    lastLogin: "5 hours ago",
+    password: 23456781
   },
   {
     name: "Michael Brown",
-    email: "m.brown@ihuza.com",
+    email: "mbrown@com",
     role: "Staff",
     status: "Active",
-    lastLogin: "1 day ago"
+    lastLogin: "1 day ago",
+    password: 87654321
   },
   {
     name: "Emily Davis",
-    email: "emily.d@ihuza.com",
+    email: "emilyd@ihuza.com",
     role: "Staff",
     status: "Inactive",
-    lastLogin: "3 days ago"
+    lastLogin: "3 days ago",
+    password: 98765432
   },
   {
     name: "David Wilson",
-    email: "d.wilson@ihuza.com",
+    email: "dwilson@ihuza.com",
     role: "Staff",
     status: "Active",
-    lastLogin: "6 hours ago"
+    lastLogin: "6 hours ago",
+    password: 90876543
   },
   {
     name: "Lisa Anderson",
-    email: "lisa.a@ihuza.com",
+    email: "lisaa@ihuza.com",
     role: "Manager",
     status: "Active",
-    lastLogin: "30 min ago"
+    lastLogin: "30 min ago",
+    password: 23456789
   },
   {
     name: "Robert Taylor",
-    email: "r.taylor@ihuza.com",
+    email: "rtaylor@ihuza.com",
     role: "Staff",
     status: "Active",
-    lastLogin: "2 days ago"
+    lastLogin: "2 days ago",
+    password: 34567890
   }
     ]
 )

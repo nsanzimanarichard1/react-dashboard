@@ -11,7 +11,9 @@ const UserTable = () => {
         <h1 className='text-xl font-bold ml-4'>Users</h1>
         <button className='bg-blue-600  text-white rounded-md p-2 mr-5'>Add User</button>
       </div>
-
+      
+      <div className='overflow-x-auto'>
+  
       <table className='w-full  border border-gray-300   '>
         <thead className=''>
           
@@ -31,7 +33,7 @@ const UserTable = () => {
                 <div className='flex gap-4'>
                   <div className='bg-[var(--primaryColor-50)] rounded-full h-12 w-12 justify-center items-centerm ml-7  p-3 '>< User className='text-center '/></div>
                   <div>
-                    <h1 className='font-bold '>{user.name}</h1>
+                    <h1 className='font-bold text-left'>{user.name}</h1>
                     <h1>{user.email}</h1>
                   </div>
                 </div>
@@ -68,7 +70,7 @@ const UserTable = () => {
         </tbody>
         
       </table>
-         
+         </div>
     </div>
   )
 

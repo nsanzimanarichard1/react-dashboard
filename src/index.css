@@ -2,7 +2,8 @@
 
 /* my customer css */
 :root {
-    --primaryColor-50: #e5e6e9;
+    --primaryColor-50:  #e5e6e9;
     --primaryColor-100: #bbcff9;
     --primaryColor-200: #5182ef;
+    --primaryColor-300: #c3dcbb;
 }
