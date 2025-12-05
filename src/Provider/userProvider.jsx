@@ -15,12 +15,12 @@ export const UsersProvider = ({children}) =>{
     password: 12345678
   },
   {
-    name: "Sarah Johnson",
-    email: "sarahj@ihuza.com",
+    name: "Richard Nsanzimana",
+    email: "nsanzimanarichard1@gmail.com",
     role: "Manager",
     status: "Active",
     lastLogin: "5 hours ago",
-    password: 23456781
+    password: 12345678
   },
   {
     name: "Michael Brown",
